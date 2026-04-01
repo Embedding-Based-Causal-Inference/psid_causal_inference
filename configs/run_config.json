@@ -1,0 +1,22 @@
+{
+    "schema_version": "v1",
+    "note_fields_list": null,
+    "rounding_rules": "nearest_1k",
+    "embedding_model_name": "all-MiniLM-L6-v2",
+    "device": "mps",
+    "pooling": "mean",
+    "max_tokens": 512,
+    "batch_size": 32,
+    "reduce_dim": 100,
+    "pca_type": "pca",
+    "trajectory_K": 3,
+    "lambda_reg": 1.0,
+    "gamma_adv": 1.0,
+    "overlap_steps": 100,
+    "learning_rate": 0.001,
+    "overlap_dim": 50,
+    "perturbation_family": "synonym_swap",
+    "perturbation_strength": 0.5,
+    "random_seed": 42,
+    "n_folds": 5
+}
